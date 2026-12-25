@@ -1,1 +1,61 @@
-# MidnightChatModStore
+# 🌙 MidnightChat Mod Store
+
+Mods and themes for MidnightChat. Everything here shows up by itself in the **Midnight Mods** app.
+
+## Install
+
+1. Download `MidnightMods.exe` from the [latest release](../../releases/latest) and open it. You need MidnightChat for Windows installed first. Windows may warn that it doesn't know the publisher, because the app isn't signed.
+2. Switch on the mods and themes you want.
+3. Click **Install** (or **Apply changes**), then close MidnightChat and open it again.
+
+Midnight Mods updates itself when a new release comes out.
+
+You can turn mods on and off and change their options in MidnightChat, under **Settings → Mods**.
+
+Your normal MidnightChat stays as it is. **Uninstall** in Midnight Mods removes the modded one.
+
+## Mods
+
+| Name | What it does |
+| --- | --- |
+| [Confetti](mods/confetti.js) | Throws confetti when someone says congrats, happy birthday, merry christmas or happy new year. |
+| [Desktop cat](mods/cat.js) | A little pixel cat that chases your mouse, sits down when it gets there, and naps when you stop. |
+| [Device badges](mods/devices.js) | Shows who is on the app. Works between people who have this mod: it adds an invisible mark to messages you send. |
+| [Emoji shortcuts](mods/emoji.js) | Type `:fire:` or `:skull:` and it sends the emoji. Messages with only emoji show up big. |
+| [Falling snow](mods/snow.js) | Gentle snow over the whole app. |
+| [Fun commands](mods/commands.js) | Adds /shrug, /flip, /unflip, /coin, /roll, /8ball and /mock. Try /roll 20. |
+| [Mentions](mods/mentions.js) | Lights up messages with `@yourname`, or any words you choose. Double-click a name to mention that person. |
+| [Message sounds](mods/sounds.js) | Plays a soft sound when someone messages you. |
+| [Mute people](mods/mute.js) | Hides someone's messages in global chat, just for you. They aren't told. |
+| [Old and new look](mods/old-ui.js) | Adds a button to switch between the original MidnightChat look and the new one. Ctrl+Shift+U works too. |
+| [Online alerts](mods/online.js) | Tells you when someone comes online. |
+| [Privacy blur](mods/privacy.js) | Blurs your chats when you click away from the window, so nobody reads over your shoulder. |
+| [Shooting stars](mods/stars.js) | Now and then, a shooting star crosses the window. |
+| [Text formatting](mods/formatting.js) | Shows \*\*bold\*\*, \*italic\*, \~\~strike\~\~, \`code\` and \|\|spoilers\|\|. People without this mod see the symbols. |
+| [Text size](mods/text-size.js) | Makes messages bigger or smaller, and lets you pick the font. |
+
+## Themes
+
+| Name | What it does |
+| --- | --- |
+| [Bubbles](themes/bubbles.css) | Private messages as chat bubbles, with yours on the right. Works together with other themes. |
+| [Compact](themes/compact.css) | Smaller avatars and tighter rows, so more messages fit. Works together with other themes. |
+| [Pitch black](themes/black.css) | True black everywhere with thin outlines. Keeps your accent colour. |
+| [Sakura](themes/sakura.css) | Soft pink on deep plum, like cherry blossom at night. |
+| [Synthwave](themes/synthwave.css) | Neon pink and cyan, with a glowing edge around every panel. |
+| [Terminal](themes/terminal.css) | Green on black, square corners and a typewriter font. |
+
+## Add your own
+
+1. Make a `.js` mod or a `.css` theme. [MAKING-MODS.md](MAKING-MODS.md) shows how, and a mod can be a single line.
+2. Try it first with **Add from file** in Midnight Mods.
+3. Put it in the `mods` or `themes` folder here with a pull request. Once it's merged, everyone sees it the next time they open Midnight Mods.
+
+Start the file with `@name`, `@author` and `@description`, because that's what people see in the app. Use a file name nobody else has: a file with the same name replaces the old one.
+
+## Stay safe
+
+##DISCLAIMER
+
+This project is currently private, but I will let you all know when it is public (if it will ever be public) thanks :3
+Mods can read your chats and send messages as you. Midnight Mods asks before it installs new or changed mod code from this store, but it can't tell whether a mod is honest. If you look after this store, read every mod before you merge it. Themes can only change how things look.
