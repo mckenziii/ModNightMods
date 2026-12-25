@@ -55,8 +55,8 @@ Start the file with `@name`, `@author` and `@description`, because that's what p
 
 ## Stay safe
 
-##DISCLAIMER
+## Disclaimer
 
-1. This project is currently private, but I will let you all know when it is public (if it will ever be public) thanks :3
+1. MidnightChat is invite-only. This store is public so members can get mods and themes, but you need an invite and an account to use the app. I'll let you all know if it ever opens up, thanks :3
 
 2. Mods can read your chats and send messages as you. Midnight Mods asks before it installs new or changed mod code from this store, but it can't tell whether a mod is honest. If you look after this store, read every mod before you merge it. Themes can only change how things look.
