@@ -1,18 +1,20 @@
 # 🌙 ModNightChat Mod Store
 
-Mods and themes for MidnightChat. Everything here shows up by itself in the **ModNightMods** app. (https://yeyeee.dev) and also it runs off his pc so it may go offline from time to time
+Mods and themes for Cat Client, the app that used to be called MidnightChat. Everything here shows up by itself in the **ModNightMods** app. (https://yeyeee.dev) and also it runs off his pc so it may go offline from time to time
 
 ## Install
 
-1. Download `ModNightMods.exe` from the [latest release](../../releases/latest) and open it. You need MidnightChat for Windows installed first. Windows may warn that it doesn't know the publisher, because the app isn't signed.
+1. Download `ModNightMods.exe` from the [latest release](../../releases/latest) and open it. You need Cat Client 0.9.0 for Windows installed first. Windows may warn that it doesn't know the publisher, because the app isn't signed.
 2. Switch on the mods and themes you want.
-3. Click **Install** (or **Apply changes**), then open **ModNightChat (MidnightChat)** from your desktop. If it was already open, close it first.
+3. Click **Install** (or **Apply changes**), then open **ModNightChat (Cat Client)** from your desktop. If it was already open, close it first.
 
 ModNightMods updates itself when a new release comes out.
 
+**Coming from 1.1?** ModNightChat now has its own folder, so you sign in once more and your mod options start fresh. Your picked mods come along, and the earlier ModNightChat stays until you delete it.
+
 You can turn mods on and off and change their options in ModNightChat, under **Settings → Mods**.
 
-Your normal MidnightChat stays as it is. **Uninstall** in ModNightMods removes the modded one.
+Your normal Cat Client stays as it is. **Uninstall** in ModNightMods removes the modded one.
 
 ## Mods
 
@@ -31,6 +33,7 @@ Your normal MidnightChat stays as it is. **Uninstall** in ModNightMods removes t
 | [Online alerts](mods/online.js) | Tells you when someone comes online. |
 | [Privacy blur](mods/privacy.js) | Blurs your chats when you click away from the window, so nobody reads over your shoulder. |
 | [Shooting stars](mods/stars.js) | Now and then, a shooting star crosses the window. |
+| [Stay signed in](mods/stay-signed-in.js) | Signs you in by itself when you open the app. If the server signs you out, a Welcome back page gets you in with one click, or a 4 to 6 digit PIN. Your password is saved on your PC, encrypted. |
 | [Text formatting](mods/formatting.js) | Shows \*\*bold\*\*, \*italic\*, \~\~strike\~\~, \`code\` and \|\|spoilers\|\|. People without this mod see the symbols. |
 | [Text size](mods/text-size.js) | Makes messages bigger or smaller, and lets you pick the font. |
 

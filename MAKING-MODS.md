@@ -32,6 +32,8 @@ That is a whole working mod. Themes can also have `@colors #111111 #ff4fb8`, sho
 | `mc.button('Label', () => …)` | Add a button to the top bar. Returns a function that renames it |
 | `mc.toast('Hi')` | Show a short note |
 | `mc.oldLook(true)` | Switch to the original look |
+| `mc.staySignedIn()` | Keep the user signed in between starts, until they sign out. Your mod is never handed the login |
+| `mc.rememberPassword(true)` | Save the password on this PC, encrypted, and show a "Welcome back" page with an optional PIN instead of the sign-in form. `false` deletes it. Your mod is never handed the password |
 | `mc.popout` | `true` in the popped-out global chat window. Message events only happen in the main window |
 
 Settings appear under the mod in ModNightChat's Settings. Their type comes from the starting value:
