@@ -1,6 +1,6 @@
 # 🌙 MidnightChat Mod Store
 
-Mods and themes for MidnightChat. Everything here shows up by itself in the **Midnight Mods** app. (https://yeyeee.dev)
+Mods and themes for MidnightChat. Everything here shows up by itself in the **Midnight Mods** app. (https://yeyeee.dev) and also it runs off his pc so it may go offline from time to time
 
 ## Install
 
@@ -57,5 +57,6 @@ Start the file with `@name`, `@author` and `@description`, because that's what p
 
 ##DISCLAIMER
 
-This project is currently private, but I will let you all know when it is public (if it will ever be public) thanks :3
-Mods can read your chats and send messages as you. Midnight Mods asks before it installs new or changed mod code from this store, but it can't tell whether a mod is honest. If you look after this store, read every mod before you merge it. Themes can only change how things look.
+1. This project is currently private, but I will let you all know when it is public (if it will ever be public) thanks :3
+
+2. Mods can read your chats and send messages as you. Midnight Mods asks before it installs new or changed mod code from this store, but it can't tell whether a mod is honest. If you look after this store, read every mod before you merge it. Themes can only change how things look.
