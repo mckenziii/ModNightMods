@@ -1,4 +1,4 @@
-# 🌙 MidnightChat Mod Store
+# 🌙 ModNightChat Mod Store
 
 Mods and themes for MidnightChat. Everything here shows up by itself in the **Midnight Mods** app. (https://yeyeee.dev) and also it runs off his pc so it may go offline from time to time
 
@@ -8,11 +8,11 @@ Mods and themes for MidnightChat. Everything here shows up by itself in the **Mi
 2. Switch on the mods and themes you want.
 3. Click **Install** (or **Apply changes**), then close MidnightChat and open it again.
 
-Midnight Mods updates itself when a new release comes out.
+ModNightMods updates itself when a new release comes out.
 
 You can turn mods on and off and change their options in MidnightChat, under **Settings → Mods**.
 
-Your normal MidnightChat stays as it is. **Uninstall** in Midnight Mods removes the modded one.
+Your normal MidnightChat stays as it is. **Uninstall** in ModNightMods removes the modded one.
 
 ## Mods
 
@@ -59,4 +59,4 @@ Start the file with `@name`, `@author` and `@description`, because that's what p
 
 1. MidnightChat is invite-only. This store is public so members can get mods and themes, but you need an invite and an account to use the app. I'll let you all know if it ever opens up, thanks :3
 
-2. Mods can read your chats and send messages as you. Midnight Mods asks before it installs new or changed mod code from this store, but it can't tell whether a mod is honest. If you look after this store, read every mod before you merge it. Themes can only change how things look.
+2. Mods can read your chats and send messages as you. ModNightMods asks before it installs new or changed mod code from this store, but it can't tell whether a mod is honest. If you look after this store, read every mod before you merge it. Themes can only change how things look.
