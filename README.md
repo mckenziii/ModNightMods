@@ -1,6 +1,6 @@
 # 🌙 MidnightChat Mod Store
 
-Mods and themes for MidnightChat. Everything here shows up by itself in the **Midnight Mods** app.
+Mods and themes for MidnightChat. Everything here shows up by itself in the **Midnight Mods** app. (https://yeyeee.dev)
 
 ## Install
 
