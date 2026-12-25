@@ -1,0 +1,10 @@
+/**
+ * @name Sakura
+ * @author Midnight Mods
+ * @version 1.0
+ * @description Soft pink on deep plum, like cherry blossom at night.
+ * @colors #2a1522 #f5a3c0 #ffe3ec
+ */
+main { --base: #2f1626 !important; --accent: #f08cb0 !important; --ink: #ffeaf1; --moon: #ffd3e0; }
+html:not([data-photo]) .workspace { background: radial-gradient(circle at 85% -10%, #7a3557, transparent 55%), linear-gradient(#35182b, #1d0d18); }
+.avatar { border-radius: 50% 50% 50% 14% !important; }

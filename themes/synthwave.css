@@ -1,0 +1,12 @@
+/**
+ * @name Synthwave
+ * @author Midnight Mods
+ * @version 1.0
+ * @description Neon pink and cyan, with a glowing edge around every panel.
+ * @colors #1b0f33 #ff4fb8 #41e8ff
+ */
+main { --base: #1b0f33 !important; --accent: #ff4fb8 !important; --lit: #41e8ff; }
+html:not([data-photo]) .workspace { background: linear-gradient(#2b1055, #14082b 60%); }
+.workspace :is(.pane, .people) { box-shadow: inset 0 0 0 1px #ff4fb866, inset 0 0 26px #ff4fb81f; }
+.who b, .topbar > strong { text-shadow: 0 0 12px #ff4fb8aa; }
+.pane form:focus-within { box-shadow: 0 0 0 1px #41e8ff, 0 0 18px #41e8ff55; }

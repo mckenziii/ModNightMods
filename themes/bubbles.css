@@ -1,0 +1,17 @@
+/**
+ * @name Bubbles
+ * @author Midnight Mods
+ * @version 1.0
+ * @description Private messages as chat bubbles, with yours on the right. Works together with other themes.
+ * @colors #1a1830 #35315a #6a45c4
+ */
+.private article > :is(.mine, .theirs) { align-self: flex-start; width: fit-content; max-width: 74%; min-width: 0; margin: 30px 16px 0 62px; padding: 8px 14px; border-radius: 4px 16px 16px 16px; background: var(--raised) !important; }
+.private article > .follow:is(.mine, .theirs) { margin-top: 3px; padding: 8px 14px; border-radius: 16px; }
+.private article > .mine:is(.mine) { align-self: flex-end; background: var(--fill) !important; border-radius: 16px 4px 16px 16px; }
+.private article > .follow.mine { border-radius: 16px; }
+.private article > .theirs > small .avatar { left: -46px; top: 0; width: 34px; height: 34px; font-size: 12px; }
+.private article > .mine > small .avatar { display: none; }
+.private article > :not(.follow) > small .who { top: -22px; left: 2px; right: auto; }
+.private article > .mine:not(.follow) > small .who { left: auto; right: 2px; }
+.private article > .mine:not(.follow) > small .who b { display: none; }
+.private article > .follow > small .who { display: none; }

@@ -1,0 +1,11 @@
+/**
+ * @name Terminal
+ * @author Midnight Mods
+ * @version 1.0
+ * @description Green on black, square corners and a typewriter font.
+ * @colors #050a06 #17452a #5dff8f
+ */
+body { font-family: "Cascadia Mono", Consolas, monospace; font-size: 13px; }
+main { --base: #050a06 !important; --accent: #2fd065 !important; --ink: #b7f7c8; --lit: #5dff8f; }
+main :is(button, input, .avatar, .pane, .people, form), .switcher::before { border-radius: 3px !important; }
+.pane form::before { content: ">"; padding-left: 10px; color: var(--lit); font-weight: 700; }

@@ -1,0 +1,10 @@
+/**
+ * @name Pitch black
+ * @author Midnight Mods
+ * @version 1.0
+ * @description True black everywhere with thin outlines. Keeps your accent colour.
+ * @colors #000000 #161616 #3a3a3a
+ */
+main { --base: #000 !important; --bg: #000; --side: #000; --raised: #161616; --hover: #222; --line: #262626; --edge: #4a4a4a; }
+main.workspace { --rail: #000; --list: #000; --panel: #000; }
+.workspace :is(.pane, .people) { box-shadow: inset 0 0 0 1px #262626; }

@@ -1,0 +1,14 @@
+/**
+ * @name Compact
+ * @author Midnight Mods
+ * @version 1.0
+ * @description Smaller avatars and tighter rows, so more messages fit. Works together with other themes.
+ * @colors #2a2740 #4a4568 #8d88a8
+ */
+.post, .private article > :is(.mine, .theirs) { margin-top: 6px; padding: 21px 48px 1px 54px; font-size: 14px; line-height: 1.35; }
+.follow, .private article > .follow:is(.mine, .theirs) { margin-top: 0; padding-top: 1px; }
+.post .avatar, .private article > * > small .avatar { width: 28px; height: 28px; font-size: 10px; }
+.post .who, .private article > * > small .who { left: 54px; top: 1px; }
+.follow .who, .private article > .follow > small .who { left: 0; width: 48px; top: 2px; }
+.person { padding: 3px 8px; }
+.person .avatar { width: 28px; height: 28px; font-size: 10px; }
