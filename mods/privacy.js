@@ -1,6 +1,6 @@
 /**
  * @name Privacy blur
- * @author Midnight Mods
+ * @author ModNightMods
  * @version 1.0
  * @description Blurs your chats when you click away from the window, so nobody reads over your shoulder.
  */

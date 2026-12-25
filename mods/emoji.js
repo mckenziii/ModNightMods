@@ -1,6 +1,6 @@
 /**
  * @name Emoji shortcuts
- * @author Midnight Mods
+ * @author ModNightMods
  * @version 1.0
  * @description Type :fire: or :skull: and it sends the emoji. Messages with only emoji show up big.
  */

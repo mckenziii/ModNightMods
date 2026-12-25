@@ -1,6 +1,6 @@
-# Making mods and themes for MidnightChat
+# Making mods and themes for ModNightChat
 
-A **theme** is a `.css` file. A **mod** is a `.js` file. Add either one in Midnight Mods with **Add from file** or **Add from link**, then click **Apply changes** and reopen MidnightChat.
+A **theme** is a `.css` file. A **mod** is a `.js` file. Add either one in ModNightMods with **Add from file** or **Add from link**, then click **Apply changes** and reopen ModNightChat.
 
 Both start with the same comment:
 
@@ -14,7 +14,7 @@ Both start with the same comment:
 mc.on('send', text => text.toUpperCase());
 ```
 
-That is a whole working mod. Themes can also have `@colors #111111 #ff4fb8`, shown as swatches in Midnight Mods.
+That is a whole working mod. Themes can also have `@colors #111111 #ff4fb8`, shown as swatches in ModNightMods.
 
 ## What `mc` can do
 
@@ -34,7 +34,7 @@ That is a whole working mod. Themes can also have `@colors #111111 #ff4fb8`, sho
 | `mc.oldLook(true)` | Switch to the original look |
 | `mc.popout` | `true` in the popped-out global chat window. Message events only happen in the main window |
 
-Settings appear under the mod in MidnightChat's Settings. Their type comes from the starting value:
+Settings appear under the mod in ModNightChat's Settings. Their type comes from the starting value:
 
 ```js
 const s = mc.settings({

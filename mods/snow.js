@@ -1,6 +1,6 @@
 /**
  * @name Falling snow
- * @author Midnight Mods
+ * @author ModNightMods
  * @version 1.0
  * @description Gentle snow over the whole app.
  */

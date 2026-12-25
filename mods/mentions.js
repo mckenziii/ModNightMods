@@ -1,6 +1,6 @@
 /**
  * @name Mentions
- * @author Midnight Mods
+ * @author ModNightMods
  * @version 1.0
  * @description Lights up messages with @yourname, or any words you choose. Double-click a name to mention that person.
  */

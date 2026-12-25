@@ -1,6 +1,6 @@
 /**
  * @name Shooting stars
- * @author Midnight Mods
+ * @author ModNightMods
  * @version 1.0
  * @description Now and then, a shooting star crosses the window.
  */

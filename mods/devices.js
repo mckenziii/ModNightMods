@@ -1,6 +1,6 @@
 /**
  * @name Device badges
- * @author Midnight Mods
+ * @author ModNightMods
  * @version 1.0
  * @description Shows who is on the app. Works between people who have this mod: it adds an invisible mark to messages you send.
  */

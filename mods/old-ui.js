@@ -1,6 +1,6 @@
 /**
  * @name Old and new look
- * @author Midnight Mods
+ * @author ModNightMods
  * @version 1.0
  * @description Adds a button to switch between the original MidnightChat look and the new one. Ctrl+Shift+U works too.
  */

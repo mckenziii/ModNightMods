@@ -1,6 +1,6 @@
 /**
  * @name Desktop cat
- * @author Midnight Mods
+ * @author ModNightMods
  * @version 1.0
  * @description A little pixel cat that chases your mouse, sits down when it gets there, and naps when you stop.
  */

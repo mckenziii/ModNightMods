@@ -1,6 +1,6 @@
 /**
  * @name Text size
- * @author Midnight Mods
+ * @author ModNightMods
  * @version 1.0
  * @description Makes messages bigger or smaller, and lets you pick the font.
  */

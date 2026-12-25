@@ -1,6 +1,6 @@
 /**
  * @name Text formatting
- * @author Midnight Mods
+ * @author ModNightMods
  * @version 1.0
  * @description Shows **bold**, *italic*, ~~strike~~, `code` and ||spoilers||. People without this mod see the symbols.
  */

@@ -1,6 +1,6 @@
 /**
  * @name Message sounds
- * @author Midnight Mods
+ * @author ModNightMods
  * @version 1.0
  * @description Plays a soft sound when someone messages you.
  */

@@ -1,6 +1,6 @@
 /**
  * @name Fun commands
- * @author Midnight Mods
+ * @author ModNightMods
  * @version 1.0
  * @description Adds /shrug, /flip, /unflip, /coin, /roll, /8ball and /mock. Try /roll 20.
  */

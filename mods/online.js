@@ -1,6 +1,6 @@
 /**
  * @name Online alerts
- * @author Midnight Mods
+ * @author ModNightMods
  * @version 1.0
  * @description Tells you when someone comes online.
  */

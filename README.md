@@ -1,16 +1,16 @@
 # 🌙 ModNightChat Mod Store
 
-Mods and themes for MidnightChat. Everything here shows up by itself in the **Midnight Mods** app. (https://yeyeee.dev) and also it runs off his pc so it may go offline from time to time
+Mods and themes for MidnightChat. Everything here shows up by itself in the **ModNightMods** app. (https://yeyeee.dev) and also it runs off his pc so it may go offline from time to time
 
 ## Install
 
-1. Download `MidnightMods.exe` from the [latest release](../../releases/latest) and open it. You need MidnightChat for Windows installed first. Windows may warn that it doesn't know the publisher, because the app isn't signed.
+1. Download `ModNightMods.exe` from the [latest release](../../releases/latest) and open it. You need MidnightChat for Windows installed first. Windows may warn that it doesn't know the publisher, because the app isn't signed.
 2. Switch on the mods and themes you want.
-3. Click **Install** (or **Apply changes**), then close MidnightChat and open it again.
+3. Click **Install** (or **Apply changes**), then open **ModNightChat (MidnightChat)** from your desktop. If it was already open, close it first.
 
 ModNightMods updates itself when a new release comes out.
 
-You can turn mods on and off and change their options in MidnightChat, under **Settings → Mods**.
+You can turn mods on and off and change their options in ModNightChat, under **Settings → Mods**.
 
 Your normal MidnightChat stays as it is. **Uninstall** in ModNightMods removes the modded one.
 
@@ -48,8 +48,8 @@ Your normal MidnightChat stays as it is. **Uninstall** in ModNightMods removes t
 ## Add your own
 
 1. Make a `.js` mod or a `.css` theme. [MAKING-MODS.md](MAKING-MODS.md) shows how, and a mod can be a single line.
-2. Try it first with **Add from file** in Midnight Mods.
-3. Put it in the `mods` or `themes` folder here with a pull request. Once it's merged, everyone sees it the next time they open Midnight Mods.
+2. Try it first with **Add from file** in ModNightMods.
+3. Put it in the `mods` or `themes` folder here with a pull request. Once it's merged, everyone sees it the next time they open ModNightMods.
 
 Start the file with `@name`, `@author` and `@description`, because that's what people see in the app. Use a file name nobody else has: a file with the same name replaces the old one.
 

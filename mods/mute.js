@@ -1,6 +1,6 @@
 /**
  * @name Mute people
- * @author Midnight Mods
+ * @author ModNightMods
  * @version 1.0
  * @description Hides someone's messages in global chat, just for you. They aren't told.
  */

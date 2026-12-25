@@ -1,6 +1,6 @@
 /**
  * @name Confetti
- * @author Midnight Mods
+ * @author ModNightMods
  * @version 1.0
  * @description Throws confetti when someone says congrats, happy birthday, merry christmas or happy new year.
  */
