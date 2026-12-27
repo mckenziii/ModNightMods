@@ -1,12 +1,12 @@
 /**
  * @name Mute people
  * @author ModNightMods
- * @version 1.0
+ * @version 1.1
  * @description Hides someone's messages in global chat, just for you. They aren't told.
  */
 const s = mc.settings({ names: { label: 'Names (commas between them)', value: '' } }, update);
 function check(post) {
-  const name = post.querySelector('b')?.firstChild?.nodeValue?.toLowerCase();
+  const name = post.querySelector('b')?.firstChild?.textContent.toLowerCase();
   post.toggleAttribute('data-muted', !!name && s.names.toLowerCase().split(',').some(n => n.trim() === name));
 }
 function update() { document.querySelectorAll('.post').forEach(check); }

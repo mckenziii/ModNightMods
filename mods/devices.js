@@ -1,7 +1,7 @@
 /**
  * @name Device badges
  * @author ModNightMods
- * @version 1.0
+ * @version 1.1
  * @description Shows who is on the app. Works between people who have this mod: it adds an invisible mark to messages you send.
  */
 // The server doesn't say what anyone is using, so the mark is the only clue. Someone whose latest message
@@ -15,7 +15,8 @@ load();
 mc.on('send', text => {
   // Morse code stops being readable with anything added to it
   const morse = text.split('\n').some(line => /^[\s.\-/·−–—]+$/.test(line));
-  return s.share && !morse && text.length < 1990 ? MARK + text : text;
+  // and a slash command has to start with the slash
+  return s.share && !morse && !text.startsWith('/') && text.length < 1990 ? MARK + text : text;
 });
 function note(m) {
   if (known[m.from]?.sent > m.sent) return;
@@ -26,7 +27,7 @@ function note(m) {
 mc.on('message', note);
 mc.on('history', note);
 
-const nameIn = row => row.querySelector(':scope > span:last-child')?.firstChild?.nodeValue;
+const nameIn = row => row.querySelector(':scope > span:last-child')?.firstChild?.textContent;
 function badge(row) {
   const name = nameIn(row), info = known[name];
   const label = name && name === mc.user ? 'App' : info ? info.app ? 'App' : 'Web or old app' : '';
@@ -37,7 +38,7 @@ mc.each('.person', badge);
 const follow = e => { if (e.key === KEY) { load(); show(); } };
 addEventListener('storage', follow);
 mc.css(`
-  .person[data-device]:has(.here) > span:last-child > small:not(.unread)::after { content: " · " attr(data-device); }
+  .person[data-device]:not([data-new=true]):has(.here) > span:last-child > small::after { content: " · " attr(data-device); }
   .person[data-device]:has(.here) > span:last-child:not(:has(small))::after { content: attr(data-device); display: block; color: color-mix(in srgb, currentColor 66%, transparent); font-size: 12px; font-weight: 400; line-height: 1.3; }
 `);
 return () => {

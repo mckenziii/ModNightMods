@@ -4,17 +4,17 @@ Mods and themes for Cat Client, the app that used to be called MidnightChat. Eve
 
 ## Install
 
-1. Download `ModNightMods.exe` from the [latest release](../../releases/latest) and open it. You need Cat Client 0.9.0 for Windows installed first. Windows may warn that it doesn't know the publisher, because the app isn't signed.
-2. Switch on the mods and themes you want.
+1. Download `ModNightMods-Setup.exe` from the [latest release](../../releases/latest), open it and click **Install**. Cat Client 0.11.7 is included, so you don't need anything else. Windows may warn that it doesn't know the publisher, because the app isn't signed.
+2. ModNightMods opens. Switch on the mods and themes you want.
 3. Click **Install** (or **Apply changes**), then open **ModNightChat (Cat Client)** from your desktop. If it was already open, close it first.
 
-ModNightMods updates itself when a new release comes out.
+ModNightMods updates itself when a new release comes out, and brings ModNightChat up to date with it. Your sign-in, PIN, settings, pictures and mods stay, and the old version's files are removed.
 
-**Coming from 1.1?** ModNightChat now has its own folder, so you sign in once more and your mod options start fresh. Your picked mods come along, and the earlier ModNightChat stays until you delete it.
+**Coming from 1.1?** Run the new setup. ModNightChat now has its own folder, so you sign in once more and your mod options start fresh. Your picked mods come along, and the earlier ModNightChat stays until you delete it.
 
 You can turn mods on and off and change their options in ModNightChat, under **Settings → Mods**.
 
-Your normal Cat Client stays as it is. **Uninstall** in ModNightMods removes the modded one.
+If you already have the normal Cat Client, it stays as it is. **Uninstall** in ModNightMods removes only ModNightChat. To remove everything, uninstall **ModNightMods (Cat Client)** in Windows Settings, under Apps.
 
 ## Mods
 
