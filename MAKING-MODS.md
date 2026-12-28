@@ -44,6 +44,7 @@ const s = mc.settings({
   loud: { label: 'Loud', value: true },
   size: { label: 'Size', value: 2, min: 1, max: 4 },
   mood: { label: 'Mood', value: 'Calm', options: ['Calm', 'Wild'] },
+  list: { label: 'A longer text', value: '', lines: 4 }, // before 1.3.1 this is a box with one line
 }, () => console.log('changed to', s.size));
 ```
 
