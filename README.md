@@ -4,11 +4,11 @@ Mods and themes for Cat Client, the app that used to be called MidnightChat. Eve
 
 ## Install
 
-1. Download `ModNightMods-Setup.exe` from the [latest release](../../releases/latest), open it and click **Install**. Cat Client 0.11.7 is included, so you don't need anything else. Windows may warn that it doesn't know the publisher, because the app isn't signed.
+1. Download `ModNightMods-Setup.exe` from the [latest release](../../releases/latest), open it and click **Install**. Cat Client is included, so you don't need anything else. Windows may warn that it doesn't know the publisher, because the app isn't signed.
 2. ModNightMods opens. Switch on the mods and themes you want.
 3. Click **Install** (or **Apply changes**), then open **ModNightChat (Cat Client)** from your desktop. If it was already open, close it first.
 
-ModNightMods updates itself when a new release comes out, and brings ModNightChat up to date with it. Your sign-in, PIN, settings, pictures and mods stay, and the old version's files are removed.
+ModNightMods updates itself when a new release comes out. From 1.4 on it also gets new versions of Cat Client straight from its owner, and only installs what he signed. Both apps look for updates every 10 minutes while they are open, and you can check any time with **Check for updates** in ModNightMods, or in ModNightChat under **Settings → Updates**. If a new Cat Client changed too much for the mods, ModNightChat stays on the version that works until there is a new ModNightMods. Your sign-in, PIN, settings, pictures and mods stay, and the old version's files are removed.
 
 **Coming from 1.1?** Run the new setup. ModNightChat now has its own folder, so you sign in once more and your mod options start fresh. Your picked mods come along, and the earlier ModNightChat stays until you delete it.
 
