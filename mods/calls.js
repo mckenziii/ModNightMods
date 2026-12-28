@@ -1,8 +1,8 @@
 /**
  * @name Self-hosted calls
  * @author ModNightMods
- * @version 1.0
- * @description Voice calls that you or a friend host. ⚠️ Read first: hosting installs Cloudflare's tunnel program (56 MB) and turns on a tunnel, which puts the call page on the internet. Joining a call doesn't.
+ * @version 1.1
+ * @description Voice calls that you or a friend host. ⚠️ Read first: hosting installs Cloudflare's tunnel program (56 MB) and turns on a tunnel, which puts the call page on the internet. Joining a call doesn't. You can turn noise suppression on or off in the call window.
  */
 // The app may only connect to its own server, and that stays so. Calls open in ModNight Voice, a small program that ModNightMods
 // installs along with this mod. Nobody joins by just clicking an invite: that program first asks for a name and shows who hosts it

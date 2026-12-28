@@ -40,7 +40,7 @@ If you already have the normal Cat Client, it stays as it is. **Uninstall** in M
 | [Privacy blur](mods/privacy.js) | Blurs your chats when you click away from the window, so nobody reads over your shoulder. |
 | [Quick reply and copy](mods/reply.js) | Point at a message to reply to it or copy it. People without this mod see your reply as "> name: message › your text". |
 | [Saved replies](mods/saved-replies.js) | Type ;brb and it sends "be right back". Make your own in Settings. |
-| [Self-hosted calls](mods/calls.js) | Voice calls that you or a friend host. ⚠️ Read first: hosting installs Cloudflare's tunnel program (56 MB) and turns on a tunnel, which puts the call page on the internet. Joining a call doesn't. |
+| [Self-hosted calls](mods/calls.js) | Voice calls that you or a friend host. ⚠️ Read first: hosting installs Cloudflare's tunnel program (56 MB) and turns on a tunnel, which puts the call page on the internet. Joining a call doesn't. You can turn noise suppression on or off in the call window. |
 | [Shooting stars](mods/stars.js) | Now and then, a shooting star crosses the window. |
 | [Stay signed in](mods/stay-signed-in.js) | Signs you in by itself when you open the app. If the server signs you out, a Welcome back page gets you in with one click, or a 4 to 6 digit PIN. Your password is saved on your PC, encrypted. |
 | [Text formatting](mods/formatting.js) | Shows \*\*bold\*\*, \*italic\*, \~\~strike\~\~, \`code\` and \|\|spoilers\|\|. People without this mod see the symbols. |
